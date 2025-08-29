@@ -81,7 +81,7 @@ export default function LetterPreview({ data, onBack }: LetterPreviewProps) {
               line-height: 1.5;
               color: #374151;
               background: white;
-              font-size: 14px;
+              font-size: 16px;
             }
             
             .letter-content {
@@ -181,7 +181,7 @@ export default function LetterPreview({ data, onBack }: LetterPreviewProps) {
               width: 100%;
               border-collapse: collapse;
               margin: 1rem 0;
-              font-size: 14px;
+              font-size: 16px;
             }
             
             th, td {
@@ -239,7 +239,7 @@ export default function LetterPreview({ data, onBack }: LetterPreviewProps) {
               body {
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
-                font-size: 13px;
+                font-size: 16px;
               }
               
               .letter-content {
@@ -250,7 +250,7 @@ export default function LetterPreview({ data, onBack }: LetterPreviewProps) {
               
               table {
                 page-break-inside: avoid;
-                font-size: 12px;
+                font-size: 15px;
               }
               
               th, td {
